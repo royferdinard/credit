@@ -1,0 +1,15 @@
+{
+  "name": "credit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tests for credit.js DOM utilities",
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "jsdom"
+  }
+}

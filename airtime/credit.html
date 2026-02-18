@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>credit generation</title>
+    <link rel="stylesheet" href="credit.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="header">
+        <h1>Safaricom Airtime, Message & Contact Scanner</h1>
+        <div class="background">
+            <button>Change background</button>
+            <div class="background-button">
+                <button onclick="setcolor('Green')">Green</button>
+                <button onclick="setcolor('Black')">Black</button>
+                <button onclick="setcolor('Purple')">Purple</button>
+                <button onclick="setcolor('white')">White</button>
+                <button onclick="setrandom()">Random</button>
+            </div>
+        </div>
+    </header>
+    <div class="airtime-button-container">
+    <button onclick="generatecredit()" id="airtimebalance">Safaricon airtime message</button>
+   <button onclick="getairtime()" id="freeairtime">Get free airtime</button>
+   <button onclick="generatecontact()" id="contact">Get new contact</button>
+    </div>
+   
+   <script src="credit.js"></script> 
+</body>
+</html>
